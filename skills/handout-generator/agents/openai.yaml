@@ -1,0 +1,4 @@
+interface:
+  display_name: "通用讲义生成"
+  short_description: "制作精讲讲义、独立刷题双册、整卷解析与考前速查，核对题图及公式"
+  default_prompt: "用 $handout-generator 根据我的材料制作讲义，保留原图与来源并检查排版。"
